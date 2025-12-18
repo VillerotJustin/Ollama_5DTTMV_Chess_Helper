@@ -184,7 +184,7 @@ while True :
     messages.append({'role': 'user', 'content': user_input})
     
     # 2. Appel a l'API Ollama
-    response = client.chat(model='gemma3:27b', messages=messages)
+    response = client.chat(model='mistral-nemo', messages=messages)
     
     # 3. Recuperation du contenu de la reponse
     bot_reply = response['message']['content']
